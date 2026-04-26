@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Practice</title>
+</head>
+<body>
+
+<script>
+
+// Data types
+
+// 1. Number
+let age = 22;
+let price = 99.50;
+let value = -10;
+
+console.log(age);
+console.log(price);
+console.log(value);
+
+// 2. String
+let name = 'Raashith';
+let userName = "Mohamed";
+let lastname = `Raja`;
+
+console.log(name);
+console.log(userName);
+console.log(lastname);
+
+
+// String Methods
+
+// 1. concat()
+let firstname = "Mohamed";
+let lastname2 = "Raashith";
+let fullname = firstname.concat(" ", lastname2);
+console.log(fullname);
+
+// 2. split()
+let foods = "apple,orange,banana,pomegranate";
+let fruits = foods.split(",");
+console.log(fruits);
+
+// 3. join()
+let arr = ["html", "css", "java", "react"];
+let str = arr.join(",");
+console.log(str);
+
+// 4. length
+let fullName2 = "Mohamed Raashith";
+let len = fullName2.length;
+console.log(len);
+
+// 5. upper/lower
+console.log("raashith".toUpperCase());
+console.log("RAASHITH".toLowerCase());
+
+// 6. includes()
+console.log("MOHAMED RAASHITH".includes("MOHAMED"));
+console.log("MOHAMED RAASHITH".includes("WELCOME"));
+
+// 7. trim()
+let user2 = "   Raashith   ";
+console.log(user2.trim());
+
+// 8. slice()
+let word = "MohamedRaashith";
+console.log(word.slice(0, 7));
+
+// 9. replace()
+let msg = "I like Javascript";
+console.log(msg.replace("Javascript", "React"));
+
+
+// Non-primitive
+
+// 1. Array
+var emp = ["Raashith", 20, "mdraashith@gmail.com", "Nidur"];
+console.log(emp[3]);
+
+var fruits2 = ["Apple", "orange", "banana", "jackfruit", "papaya",
+    ["mango", "goa", "pomegranate", "grapes"]
+];
+console.log(fruits2[5][3]);
+
+
+// 2. Object
+
+const stu = {
+    sname: "raashith",
+    sage: 20,
+    scity: "chennai",
+    sphno: 9597212376,
+    sresult: "Pass",
+};
+
+// Dot notation
+console.log(stu.sname);
+console.log(stu.sage);
+console.log(stu.sresult);
+
+// Bracket notation
+console.log(stu["scity"]);
+
+</script>
+
+</body>
+</html>
